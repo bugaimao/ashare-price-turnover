@@ -1,7 +1,9 @@
 import argparse
 from pathlib import Path
+
 import pandas as pd
-from evaluation import load, daily, stats
+
+from evaluation import daily, load, stats
 from factor import baseline
 
 SPLITS = {
