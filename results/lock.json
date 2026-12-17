@@ -2,5 +2,5 @@
   "parameter": 10,
   "criterion": "max within modified grid of min(train, validation) mean RankIC",
   "beats_baseline_in_selection": true,
-  "source_sha256": "5627d72ce434b14b4d076220f2c13639cbcec5123440c683e433843e19025c2c"
+  "source_sha256": "bed2b881eb5be2bff74a3aa73720d45cc7f21b096b2b1f8f713da44a4ece8129"
 }
